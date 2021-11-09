@@ -2,7 +2,7 @@
 
 ### Overall 
 
-![Overall](cdn.discordapp.com/attachments/632960013631225893/907642068128632862/Screen_Shot_2564-11-09_at_21.45.27.png)
+![Overall](https://cdn.discordapp.com/attachments/632960013631225893/907642068128632862/Screen_Shot_2564-11-09_at_21.45.27.png)
 
 ### Inventory
 
