@@ -2,16 +2,16 @@
 
 ### Overall 
 
-![Overall](https://cdn.discordapp.com/attachments/803211126187753492/884689860093444136/Screen_Shot_2564-09-07_at_13.41.29.png)
+![Overall](cdn.discordapp.com/attachments/632960013631225893/907642068128632862/Screen_Shot_2564-11-09_at_21.45.27.png)
 
 ### Inventory
 
-![Inventory](https://cdn.discordapp.com/attachments/803211126187753492/884691795651461130/Screen_Shot_2564-09-07_at_13.49.10.png)
+![Inventory](https://cdn.discordapp.com/attachments/632960013631225893/907641962109222952/Screen_Shot_2564-11-09_at_21.44.57.png)
 
 The test coverage is 100% for **Inventory class**
 
 ### CoffeeMaker
 
-![CoffeeMaker](https://cdn.discordapp.com/attachments/803211126187753492/884691958889594900/Screen_Shot_2564-09-07_at_13.49.51.png)
+![CoffeeMaker](https://cdn.discordapp.com/attachments/632960013631225893/907642008036868096/Screen_Shot_2564-11-09_at_21.45.14.png)
 
 The test coverage is 100% for **CoffeeMaker class**
